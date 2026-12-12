@@ -1,0 +1,13 @@
+# Build output
+.build/
+.swiftpm/
+dist/
+
+# Other projects' code kept for reference; see the README's credits.
+ref/
+
+# Editors and macOS
+.vscode/
+.idea/
+*.xcodeproj/
+.DS_Store
